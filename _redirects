@@ -1,0 +1,5 @@
+# Redirecciones de Netlify: mantienen funcionando las URLs de la versión anterior.
+/pages/Form.html            /pages/contact.html   301
+/pages/addproduct.html      /pages/admin.html     301
+/pages/login/login.html     /pages/login.html     301
+/pages/error404.html        /404.html             301
